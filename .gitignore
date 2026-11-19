@@ -6,8 +6,6 @@ input/
 *.db
 *.db-wal
 *.db-shm
-.env
-.env.*
 !.env.example
 config/*.yaml
 !config/*.example.yaml
@@ -22,3 +20,4 @@ coverage/
 docs/testing/screenshots/
 site/dist/
 site/.wrangler/
+config.bat
